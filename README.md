@@ -1,8 +1,10 @@
 # Komentár k zákonu č. 384/2025 Z. z., o evidencii tržieb
 
-Odborný komentár k slovenskému zákonu o evidencii tržieb — predpisu upravujúcemu elektronickú evidenciu tržieb (tzv. e-Kasa), povinnosti predávajúceho pri prijímaní tržby za predaj tovaru alebo poskytovanie služby, podmienky používania pokladnice eKasa a zasielanie údajov do systému pre pokladnice eKasa, konanie o certifikácii pokladničného programu a chráneného dátového úložiska, náležitosti pokladničného dokladu, ochranu a uchovávanie údajov, ako aj pôsobnosť a právomoci orgánov finančnej správy vrátane správnych deliktov a sankcií za porušenie povinností pri evidencii tržieb. Zákon nadobudol účinnosť 1. januára 2026. Komentár pokrýva Čl. I (§ 1 – § 21) — **21 paragrafových jednotiek**; novelizačné časti (Čl. II a nasl.) nie sú predmetom tohto komentára.
+Odborný komentár k slovenskému zákonu o evidencii tržieb — predpisu upravujúcemu elektronickú evidenciu tržieb (tzv. e-Kasa), povinnosti predávajúceho pri prijímaní tržby za predaj tovaru alebo poskytovanie služby, podmienky používania pokladnice eKasa a zasielanie údajov do systému pre pokladnice eKasa, konanie o certifikácii pokladničného programu a chráneného dátového úložiska, náležitosti pokladničného dokladu, ochranu a uchovávanie údajov, ako aj pôsobnosť a právomoci orgánov finančnej správy vrátane správnych deliktov a sankcií za porušenie povinností pri evidencii tržieb. Zákon nadobudol účinnosť 1. januára 2026. Komentár pokrýva Čl. I (§ 1 – § 21) — **22 paragrafových jednotiek** (vrátane § 19a vloženého novelou); novelizačné časti (Čl. II a nasl.) nie sú predmetom tohto komentára.
 
-Konsolidované znenie k **28. 2. 2026**, zdroj [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2025/384/20260228.html).
+Konsolidované znenie k **19. 12. 2026**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2025/384/20261219.html).
+
+Komentár bol aktualizovaný na znenie účinné od 19. 12. 2026 (novela zákonom č. 335/2026 Z. z.); prepracované boli ustanovenia § 16 a § 17 a doplnený bol výklad k novému § 19a. K dátumu aktualizácie neboli na Slov-Lexe evidované žiadne budúce znenia.
 
 ## Obsah
 
